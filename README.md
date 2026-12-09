@@ -2,6 +2,7 @@
 
 Two complete gameplay systems written in Luau. Each one has a server script that owns the money and the items, a client script that does all the visuals, one Config module for every tunable number, and an Edit-time build script that creates the world pieces.
 
+- **Video portfolio:** https://rainodevsportfolio.netlify.app/
 - **Contact:** Discord `ilovebigmacs0589`
 
 ---
